@@ -62,7 +62,7 @@ LMCMark is a rigorous, human-annotated bilingual dataset constructed via a three
 ### 1. Clone the project repository
 
 ```bash
-git clone https://github.com/flozxwer/FreeCite
+git clone https://anonymous.4open.science/r/FreeCite-A972
 ```
 
 ### 2. Set up the environment
@@ -263,7 +263,7 @@ Links to LongCite GitHub repository: https://github.com/THUDM/LongCite
    ```bash
    python pick_100.py
    ```
-   The sampling results are located at [LMCMark Dataset](https://huggingface.co/datasets/flozxwer/LMCMark).  
+   The sampling results are located at [LMCMark Dataset](https://huggingface.co/datasets/lmc12345678/LMCMark).  
 
 3. **Run Evaluation Script**  
    Finally, run the evaluation script to evaluate the performance of the model. The evaluation script is called `eval.py`:

@@ -10,7 +10,7 @@
         <img alt="arXiv Paper" src="https://img.shields.io/badge/Paper-arXiv-red">
     </a> -->
     &nbsp&nbsp
-    <a href="https://huggingface.co/datasets/flozxwer/LMCMark">
+    <a href="https://huggingface.co/datasets/lmc12345678/LMCMark">
         <img alt="HuggingFace Dataset" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=000">
     </a>
 </p>
